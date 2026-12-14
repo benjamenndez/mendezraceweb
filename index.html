@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://ss-cnt-001c.esmsv.com https://*.googleusercontent.com; connect-src 'self' https://tiny-pasca-2c9d60.netlify.app https://docs.google.com https://*.googleusercontent.com; frame-src https://www.openstreetmap.org; base-uri 'self'; form-action 'self'; object-src 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.instagram.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://ss-cnt-001c.esmsv.com https://*.googleusercontent.com; connect-src 'self' https://tiny-pasca-2c9d60.netlify.app https://docs.google.com https://*.googleusercontent.com; frame-src https://www.openstreetmap.org https://www.instagram.com; base-uri 'self'; form-action 'self'; object-src 'none';">
 <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
 <title>Mendezrace | Distribuidor oficial Twitter Bikes en Río Ceballos, Córdoba</title>
 <meta name="description" content="Distribuidor oficial de bicicletas Twitter en Argentina. Ruta, Mountain, Gravel, cascos y repuestos. Envíos a todo el país. Local en Río Ceballos, Córdoba.">
@@ -89,6 +89,7 @@
     max-width:100%;
     overflow-x:hidden;
   }
+
   h1,h2,h3{
     font-family:'Poppins',sans-serif;
     font-weight:800;
@@ -505,7 +506,7 @@
   .brand .dot{color:var(--accent);}
 
   /* Category shop strip */
-  .trust-bar{padding:26px 0; margin-top:40px;}
+  .trust-bar{padding:26px 0; margin-top:40px; border-bottom:none;}
   .trust-bar-grid{display:flex; flex-wrap:wrap;}
   .trust-item{
     flex:1; min-width:220px;
@@ -1108,6 +1109,18 @@
       gap:12px;
     }
   }
+
+  /* Reels */
+  .reels-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:20px;
+    min-width:0;
+  }
+  .reels-grid > div{min-width:0; position:relative; height:460px;}
+  .reels-grid .instagram-media{position:absolute !important; inset:0 !important; width:100% !important; height:100% !important; min-width:0 !important; margin:0 !important;}
+  @media (max-width:640px){
+    .reels-grid{grid-template-columns:repeat(2,1fr); gap:12px;}
+    .reels-grid > div{height:360px;}
+  }
   .cat-card{
     background:#0d0e0c;
     border-radius:22px;
@@ -1617,6 +1630,14 @@
   </div>
 </section>
 
+<section id="destacados" class="cat-shop">
+  <div class="wrap">
+    <div class="mono cat-shop-eyebrow">Lo más pedido</div>
+    <h2 class="cat-shop-title">Productos destacados</h2>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
 <section id="trustBar" class="trust-bar">
   <div class="wrap trust-bar-grid">
     <div class="trust-item">
@@ -1642,6 +1663,18 @@
     </div>
   </div>
 </section>
+
+<section id="reels" class="cat-shop">
+  <div class="wrap">
+    <div class="reels-grid">
+      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/DgOSya7tBcW/" data-instgrm-version="14"></blockquote></div>
+      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/DgD-6-SNtiF/" data-instgrm-version="14"></blockquote></div>
+      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/Df2i6zyAEvs/" data-instgrm-version="14"></blockquote></div>
+      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/DfitPlORbmU/" data-instgrm-version="14"></blockquote></div>
+    </div>
+  </div>
+</section>
+<script async src="https://www.instagram.com/embed.js"></script>
 
 <section id="catalogo">
   <div class="cat-hero cat-hero-twitter cat-hero-video-bg" id="catTwitterHero">
@@ -3629,15 +3662,29 @@
 (function(){
   var reviewsData = [
     {
+      name: 'Gabriel Juarez',
+      time: 'Hace 3 días',
+      avatar: 'https://lh3.googleusercontent.com/a/ACg8ocJIQBwGT-8AiYPi3taKvU5pb0ek_H0_qEnj9251IhYtQi-s8g=w96-h96-p-rp-mo-br100',
+      initial: 'G',
+      text: 'Excelente atención y precio. Para seguir conociendo las sierras. Gracias Yupanqui y David.'
+    },
+    {
+      name: 'benjamin lelli',
+      time: '2 semanas atrás',
+      avatar: 'https://lh3.googleusercontent.com/a/ACg8ocIIxNnEIOS18Z1ZOY5RPuGFhY1zOPmD9-rE7oEEcxbkAp2bgg=w96-h96-p-rp-mo-br100',
+      initial: 'B',
+      text: 'Muy buena atención.'
+    },
+    {
       name: 'Daniel Lipuma',
-      time: 'Reciente',
+      time: 'Hace un mes',
       avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjWHEd4_ZCd2qbcMVn5ie3FF03501DM9dDmysu_DtWbbQkjQ5tsP6g=w96-h96-p-rp-mo-br100',
       initial: 'D',
       text: 'Excelente atención.'
     },
     {
       name: 'Ale Garnacho',
-      time: 'Hace 1 mes',
+      time: 'Hace 2 meses',
       avatar: 'https://lh3.googleusercontent.com/a/ACg8ocKmJHWrm0fgyIci88mTHJ_ODnRo_NTugLKzIo7_2zdhjWKV=w96-h96-p-rp-mo-br100',
       initial: 'A',
       text: 'Muy buena atención y calidad.'
@@ -3663,14 +3710,6 @@
   }
 })();
 </script>
-
-<section id="destacados" class="cat-shop">
-  <div class="wrap">
-    <div class="mono cat-shop-eyebrow">Lo más pedido</div>
-    <h2 class="cat-shop-title">Productos destacados</h2>
-    <div class="featured-grid" id="featuredGrid"></div>
-  </div>
-</section>
 
 <section id="distribuidores">
   <div class="wrap">
