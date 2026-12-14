@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.instagram.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://ss-cnt-001c.esmsv.com https://*.googleusercontent.com; connect-src 'self' https://tiny-pasca-2c9d60.netlify.app https://docs.google.com https://*.googleusercontent.com; frame-src https://www.openstreetmap.org https://www.instagram.com; base-uri 'self'; form-action 'self'; object-src 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://ss-cnt-001c.esmsv.com https://*.googleusercontent.com; connect-src 'self' https://tiny-pasca-2c9d60.netlify.app https://docs.google.com https://*.googleusercontent.com; frame-src https://www.openstreetmap.org; base-uri 'self'; form-action 'self'; object-src 'none';">
 <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
 <title>Mendezrace | Distribuidor oficial Twitter Bikes en Río Ceballos, Córdoba</title>
 <meta name="description" content="Distribuidor oficial de bicicletas Twitter en Argentina. Ruta, Mountain, Gravel, cascos y repuestos. Envíos a todo el país. Local en Río Ceballos, Córdoba.">
@@ -1100,6 +1100,9 @@
     display:grid; grid-template-columns:repeat(3,1fr); gap:20px;
     min-width:0;
   }
+  @media (min-width:861px){
+    .featured-grid > :nth-child(4){display:none !important;}
+  }
   @media (max-width:860px){
     .featured-grid{grid-template-columns:1fr 1fr; gap:14px;}
   }
@@ -1115,11 +1118,10 @@
     display:grid; grid-template-columns:repeat(4,1fr); gap:20px;
     min-width:0;
   }
-  .reels-grid > div{min-width:0; position:relative; height:460px;}
-  .reels-grid .instagram-media{position:absolute !important; inset:0 !important; width:100% !important; height:100% !important; min-width:0 !important; margin:0 !important;}
+  .reels-grid > div{min-width:0;}
+  .reel-video{width:100%; aspect-ratio:9/16; object-fit:cover; border-radius:10px; background:#000; display:block;}
   @media (max-width:640px){
     .reels-grid{grid-template-columns:repeat(2,1fr); gap:12px;}
-    .reels-grid > div{height:360px;}
   }
   .cat-card{
     background:#0d0e0c;
@@ -1667,14 +1669,13 @@
 <section id="reels" class="cat-shop">
   <div class="wrap">
     <div class="reels-grid">
-      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/DgOSya7tBcW/" data-instgrm-version="14"></blockquote></div>
-      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/DgD-6-SNtiF/" data-instgrm-version="14"></blockquote></div>
-      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/Df2i6zyAEvs/" data-instgrm-version="14"></blockquote></div>
-      <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/mendezracearg/reel/DfitPlORbmU/" data-instgrm-version="14"></blockquote></div>
+      <div><video class="reel-video" controls playsinline preload="metadata"><source src="img/reel-1.mp4" type="video/mp4"></video></div>
+      <div><video class="reel-video" controls playsinline preload="metadata"><source src="img/reel-2.mp4" type="video/mp4"></video></div>
+      <div><video class="reel-video" controls playsinline preload="metadata"><source src="img/reel-3.mp4" type="video/mp4"></video></div>
+      <div><video class="reel-video" controls playsinline preload="metadata"><source src="img/reel-4.mp4" type="video/mp4"></video></div>
     </div>
   </div>
 </section>
-<script async src="https://www.instagram.com/embed.js"></script>
 
 <section id="catalogo">
   <div class="cat-hero cat-hero-twitter cat-hero-video-bg" id="catTwitterHero">
