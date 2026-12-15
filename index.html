@@ -5789,6 +5789,7 @@ function setPageMode(isHome){
   var dist = document.getElementById('distribuidores');
   var destacados = document.getElementById('destacados');
   var googleReviews = document.getElementById('googleReviews');
+  var reels = document.getElementById('reels');
   var catalogo = document.getElementById('catalogo');
   var catFilterWrap = document.getElementById('catFilterWrap');
   if(hero) hero.style.display = isHome ? '' : 'none';
@@ -5796,6 +5797,7 @@ function setPageMode(isHome){
   if(dist) dist.style.display = isHome ? '' : 'none';
   if(destacados) destacados.style.display = isHome ? '' : 'none';
   if(googleReviews) googleReviews.style.display = isHome ? '' : 'none';
+  if(reels) reels.style.display = isHome ? '' : 'none';
   if(catalogo) catalogo.style.display = isHome ? 'none' : '';
   if(catFilterWrap) catFilterWrap.style.display = isHome ? 'none' : '';
 }
